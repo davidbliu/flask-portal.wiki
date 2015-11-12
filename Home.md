@@ -1,4 +1,8 @@
 Welcome to the flask-portal wiki!
 
-Here are some pages
+API Documentation
 [[Api Docs]]
+
+Dev: Setting Up
+- Clone the repo
+- Install [[Dependencies]]
